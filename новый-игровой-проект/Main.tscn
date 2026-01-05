@@ -1,0 +1,25 @@
+[gd_scene load_steps=6 format=3 uid="uid://duk4uns2q5v5a"]
+
+[ext_resource type="Script" uid="uid://c102jrknpw4ds" path="res://main.gd" id="1_cm0pq"]
+[ext_resource type="PackedScene" uid="uid://e6vyos38tg1l" path="res://scripts/manager/RoomManager.tscn" id="2_3dxm6"]
+[ext_resource type="PackedScene" uid="uid://dlsioeg1e078f" path="res://scenes/player/Player.tscn" id="2_fos0i"]
+[ext_resource type="PackedScene" uid="uid://bdymum64qt30n" path="res://assets/art/ui/SimpleJoystick.tscn" id="3_3dxm6"]
+[ext_resource type="PackedScene" uid="uid://dj42bfnnsx1ge" path="res://scenes/rooms/Room.tscn" id="4_lgr22"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_cm0pq")
+
+[node name="Gameworld" type="Node2D" parent="."]
+
+[node name="RoomManager" parent="Gameworld" instance=ExtResource("2_3dxm6")]
+
+[node name="Room" parent="Gameworld/RoomManager" instance=ExtResource("4_lgr22")]
+
+[node name="Player" parent="Gameworld" instance=ExtResource("2_fos0i")]
+position = Vector2(500, 500)
+
+[node name="SimpleJoystick" parent="." instance=ExtResource("3_3dxm6")]
+offset_left = 100.0
+offset_top = 800.0
+offset_right = 100.0
+offset_bottom = 800.0

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://dj42bfnnsx1ge"]
+
+[ext_resource type="Script" uid="uid://ceebwqhk8otd6" path="res://scenes/rooms/room.gd" id="1_iaoa5"]
+
+[sub_resource type="TileSet" id="TileSet_vsxtw"]
+
+[node name="Room" type="TileMap"]
+tile_set = SubResource("TileSet_vsxtw")
+format = 2
+script = ExtResource("1_iaoa5")

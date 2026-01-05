@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3 uid="uid://bdymum64qt30n"]
+
+[ext_resource type="Script" uid="uid://b6fqwn0wwoqwd" path="res://assets/art/ui/simple_joystick.gd" id="1_e2tav"]
+
+[node name="SimpleJoystick" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_e2tav")
+
+[node name="Background" type="TextureRect" parent="."]
+modulate = Color(1, 1, 1, 0.48235294)
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 200.0
+expand_mode = 1
+stretch_mode = 3
+
+[node name="Knob" type="TextureRect" parent="."]
+modulate = Color(1, 1, 1, 0.3647059)
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+expand_mode = 1
+stretch_mode = 3

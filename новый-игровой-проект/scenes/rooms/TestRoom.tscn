@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://buibfmk330qoy"]
+
+[ext_resource type="Script" uid="uid://dpmhodlhe3pax" path="res://scenes/rooms/TestRoom.gd" id="1_vfb3a"]
+
+[node name="TestRoom" type="Node2D"]
+script = ExtResource("1_vfb3a")

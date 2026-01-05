@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://cy5h486s3p37p"]
+
+[ext_resource type="PackedScene" uid="uid://dj42bfnnsx1ge" path="res://scenes/rooms/Room.tscn" id="1_elqb8"]
+
+[node name="Main" type="Node"]
+
+[node name="GameWorld" type="Node2D" parent="."]
+
+[node name="Room" parent="GameWorld" instance=ExtResource("1_elqb8")]

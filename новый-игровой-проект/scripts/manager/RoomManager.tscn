@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://e6vyos38tg1l"]
+
+[ext_resource type="Script" uid="uid://dq4r3k1hr6a4y" path="res://scripts/manager/RoomManager.gd" id="1_h1oog"]
+
+[node name="RoomManager" type="Node2D"]
+script = ExtResource("1_h1oog")
